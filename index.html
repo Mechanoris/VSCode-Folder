@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Recipe List</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <h1>Recipe List</h1>
+      <p>Add a recipe name + description, then save it to the list.</p>
+    </header>
+
+    <section class="form-section">
+      <form id="recipeForm" class="recipe-form">
+        <div class="field">
+          <label for="recipeName">Recipe Name</label>
+          <input id="recipeName" name="name" type="text" placeholder="e.g., Chocolate Chip Cookies" required />
+        </div>
+
+        <div class="field">
+          <label for="recipeDescription">Description</label>
+          <textarea
+            id="recipeDescription"
+            name="description"
+            rows="3"
+            placeholder="e.g., Soft, chewy, and loaded with chocolate chips."
+            required
+          ></textarea>
+        </div>
+
+        <button type="submit" class="btn primary">Add Recipe</button>
+      </form>
+    </section>
+
+    <section class="list-section">
+      <h2>Saved Recipes</h2>
+      <ul id="recipeList" class="recipe-list"></ul>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
